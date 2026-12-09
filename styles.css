@@ -1,6 +1,6 @@
 :root {
   color-scheme: light;
-  --paper: #f8f6f2;
+  --paper: #ebe2cc;
   --gold: #8d673d;
 }
 
@@ -71,7 +71,6 @@ a {
 }
 
 .cover__prompt {
-  animation: prompt-pulse 2.2s ease-in-out infinite;
   bottom: max(5vh, env(safe-area-inset-bottom));
   height: auto;
   max-width: 35vw;
@@ -258,6 +257,11 @@ a {
 
 @media (min-width: 760px) {
   .cover {
+    display: none;
+  }
+
+  .invitation .save-the-date-mark,
+  .invitation .calendar-link {
     display: none;
   }
 
