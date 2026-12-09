@@ -59,7 +59,7 @@ a {
 
 .cover__art {
   backface-visibility: hidden;
-  filter: drop-shadow(0 10px 22px rgba(101, 76, 48, .16));
+  filter: drop-shadow(0 10px 22px rgba(206, 203, 200, 0.16));
   image-rendering: auto;
   left: 50%;
   object-fit: contain;
@@ -67,7 +67,7 @@ a {
   position: absolute;
   top: 50%;
   transform: translate(-50%, -50%) translateZ(0);
-  width: 90%;
+  width: 100%;
 }
 
 .cover__prompt {
