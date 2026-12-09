@@ -60,13 +60,14 @@ a {
 .cover__art {
   backface-visibility: hidden;
   filter: drop-shadow(0 10px 22px rgba(101, 76, 48, .16));
-  height: 100%;
   image-rendering: auto;
-  object-fit: cover;
+  left: 50%;
+  object-fit: contain;
   object-position: center;
   position: absolute;
-  transform: translateZ(0);
-  width: 100%;
+  top: 50%;
+  transform: translate(-50%, -50%) translateZ(0);
+  width: 90%;
 }
 
 .cover__prompt {
