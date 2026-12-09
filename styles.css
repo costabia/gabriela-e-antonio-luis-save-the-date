@@ -59,6 +59,8 @@ a {
 
 .cover__art {
   backface-visibility: hidden;
+  filter: drop-shadow(0 10px 22px rgba(101, 76, 48, .16));
+  height: 100%;
   image-rendering: auto;
   object-fit: cover;
   object-position: center;
