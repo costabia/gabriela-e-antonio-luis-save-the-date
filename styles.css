@@ -1,0 +1,278 @@
+:root {
+  color-scheme: light;
+  --paper: #f8f6f2;
+  --gold: #8d673d;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+html,
+body {
+  min-width: 320px;
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  background: var(--paper);
+  color: var(--gold);
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+.save-the-date {
+  min-height: 100svh;
+  overflow: hidden;
+  position: relative;
+}
+
+.cover {
+  align-items: center;
+  background: var(--paper);
+  border: 0;
+  cursor: pointer;
+  display: flex;
+  height: 100svh;
+  justify-content: center;
+  inset: 0;
+  overflow: hidden;
+  padding: 0;
+  position: fixed;
+  transition: opacity 650ms ease, transform 850ms cubic-bezier(.2, .75, .25, 1);
+  width: 100%;
+  z-index: 2;
+}
+
+.cover__art {
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  position: absolute;
+  width: 100%;
+}
+
+.cover__prompt {
+  animation: prompt-pulse 2.2s ease-in-out infinite;
+  bottom: max(5vh, env(safe-area-inset-bottom));
+  height: auto;
+  max-width: 35vw;
+  letter-spacing: .12em;
+  position: absolute;
+  width: 170px;
+}
+
+.cover__mark {
+  top: max(5vh, calc(env(safe-area-inset-top) + 24px));
+  height: auto;
+  max-width: 28vw;
+  position: absolute;
+  width: 190px;
+}
+
+.cover.is-opening {
+  opacity: 0;
+  pointer-events: none;
+  transform: scale(1.035);
+}
+
+.invitation {
+  align-items: center;
+  background-color: var(--paper);
+  background-image: url("assets/2x/fundo-pag2@2x.png");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  min-height: 100svh;
+  overflow: hidden;
+  padding: max(20px, env(safe-area-inset-top)) 16px max(24px, env(safe-area-inset-bottom));
+}
+
+.invitation__content {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  gap: clamp(20px, 6.4svh, 42px);
+  justify-content: center;
+  max-width: 760px;
+  width: 100%;
+}
+
+.artwork {
+  aspect-ratio: 1 / 1.13;
+  max-height: 68svh;
+  position: relative;
+  width: min(94vw, 570px);
+}
+
+.artwork img {
+  display: block;
+  height: auto;
+  max-width: none;
+  object-fit: contain;
+  position: absolute;
+}
+
+.artwork__envelope {
+    right: 18%;
+    width: 88%;
+    bottom: 12%;
+    z-index: 1;
+  }
+
+.artwork__card {
+    left: 17%;
+    top: 45%;
+    width: 80%;
+    z-index: 4;
+}
+
+.artwork__flower {
+  width: 39%;
+  z-index: 3;
+}
+
+.artwork__flower--top {
+  right: 10%;
+  top: 25%;
+}
+
+.artwork__flower--bottom {
+  bottom: 1%;
+  left: 1%;
+  transform: rotate(-15deg);
+}
+
+.save-the-date-mark {
+  display: block;
+  height: auto;
+  max-width: 38vw;
+  width: 190px;
+}
+
+.calendar-link {
+  display: inline-block;
+  line-height: 0;
+  max-width: min(38vw, 190px);
+  transition: transform 180ms ease;
+}
+
+.calendar-link:active {
+  transform: scale(.97);
+}
+
+.calendar-link img {
+  display: block;
+  height: auto;
+  width: 100%;
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(14px);
+}
+
+.invitation.is-revealing .reveal {
+  animation: reveal-in 650ms cubic-bezier(.2, .8, .2, 1) both;
+}
+
+.invitation.is-revealing .reveal--envelope {
+  animation-delay: 180ms;
+}
+
+.invitation.is-revealing .reveal--flower-top {
+  animation-delay: 460ms;
+}
+
+.invitation.is-revealing .reveal--card {
+  animation-delay: 700ms;
+}
+
+.invitation.is-revealing .reveal--flower-bottom {
+  animation-delay: 940ms;
+}
+
+.invitation.is-revealing .reveal--mark {
+  animation-delay: 1180ms;
+}
+
+.invitation.is-revealing .reveal--calendar {
+  animation-delay: 1420ms;
+}
+
+@keyframes reveal-in {
+  from {
+    opacity: 0;
+    transform: translateY(18px) scale(.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes prompt-pulse {
+  50% {
+    opacity: .58;
+  }
+}
+
+@media (max-height: 650px) {
+  .invitation__content {
+    gap: 8px;
+  }
+
+  .artwork {
+    max-height: 59svh;
+    width: min(82vw, 440px);
+  }
+
+  .save-the-date-mark {
+    width: 150px;
+  }
+
+  .calendar-link {
+    max-width: min(68vw, 250px);
+  }
+}
+
+@media (min-width: 760px) {
+  .cover {
+    display: none;
+  }
+
+  .invitation {
+    padding-bottom: 40px;
+    padding-top: 40px;
+  }
+
+  .artwork {
+    max-height: 70svh;
+  }
+
+  .cover__art {
+    object-fit: contain;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: .01ms !important;
+  }
+}

@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Gabriela e Antonio Luiz//Save the Date//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:gabriela-antonio-luiz-2027-11-27@save-the-date
+DTSTAMP:20261209T134200Z
+DTSTART;VALUE=DATE:20271127
+DTEND;VALUE=DATE:20271128
+SUMMARY:Casamento Gabriela e Antonio Luiz
+LOCATION:Igreja Bom Jesus da Pedra Fria
+DESCRIPTION:Save the Date — Gabriela e Antonio Luiz
+END:VEVENT
+END:VCALENDAR
