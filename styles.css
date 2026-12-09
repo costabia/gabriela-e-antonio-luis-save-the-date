@@ -96,6 +96,7 @@ a {
 .invitation {
   align-items: center;
   background-color: var(--paper);
+  background-attachment: fixed;
   background-image: url("assets/2x/fundo-pag2@2x.png");
   background-position: center;
   background-repeat: no-repeat;
