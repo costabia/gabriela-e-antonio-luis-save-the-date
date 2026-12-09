@@ -39,6 +39,10 @@ a {
 .cover {
   align-items: center;
   background: var(--paper);
+  background-image: url("assets/2x/fundo-pag2@2x.png");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
   border: 0;
   cursor: pointer;
   display: flex;
@@ -54,10 +58,12 @@ a {
 }
 
 .cover__art {
-  height: 100%;
+  backface-visibility: hidden;
+  image-rendering: auto;
   object-fit: cover;
   object-position: center;
   position: absolute;
+  transform: translateZ(0);
   width: 100%;
 }
 
