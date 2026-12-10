@@ -38,7 +38,9 @@ a {
 
 .save-the-date::before {
   background-color: var(--paper);
-  background-image: url("assets/2x/FUNDO-NOVO.png");
+  background-image:
+    linear-gradient(rgba(255, 255, 255, .5), rgba(255, 255, 255, .5)),
+    url("assets/2x/FUNDO-NOVO.png");
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
@@ -52,7 +54,9 @@ a {
 .cover {
   align-items: center;
   background: var(--paper);
-  background-image: url("assets/2x/FUNDO-NOVO.png");
+  background-image:
+    linear-gradient(rgba(255, 255, 255, .5), rgba(255, 255, 255, .5)),
+    url("assets/2x/FUNDO-NOVO.png");
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
