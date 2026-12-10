@@ -153,20 +153,21 @@ a {
 .artwork__envelope {
   left: 18%;
   width: 80%;
-  bottom: 2%;
+  top: 70%;
   z-index: 1;
 }
 
 .artwork__church {
-    bottom: 58%;
+    bottom: 40%;
     width: 96%;
     z-index: 2;
     opacity: 80%;
+    right: 9%;
 }
 
 .artwork__card {
-    top: 15%;
-    width: 90%;
+    top: 35%;
+    width: 95%;
     z-index: 4;
 }
 
@@ -176,13 +177,13 @@ a {
 }
 
 .artwork__flower--top {
-right: -20%;
-    top: 15%;
+right: -22%;
+    top: 25%;
     z-index: 0 !important;
 }
 
 .artwork__flower--bottom {
-  top: 40%;
+  top: 65%;
   left: -15%;
   transform: rotate(-15deg);
 }
@@ -197,7 +198,8 @@ right: -20%;
 .calendar-link {
   display: inline-block;
   line-height: 0;
-  max-width: min(38vw, 190px);
+  width: min(38vw, 190px);
+  max-width: 100%;
   transition: transform 180ms ease;
 }
 
@@ -280,13 +282,22 @@ right: -20%;
   }
 
   .calendar-link {
-    max-width: min(68vw, 250px);
+    width: min(68vw, 250px);
   }
 }
 
 @media (min-width: 760px) {
   .cover {
     display: none;
+  }
+
+  .invitation__content {
+    left: 50%;
+    position: absolute;
+    top: calc(50% - clamp(48px, 10svh, 96px));
+    transform: translate(-50%, -50%) scale(1.2);
+    transform-origin: center;
+    width: 100%;
   }
 
   .invitation .save-the-date-mark,
@@ -300,7 +311,7 @@ right: -20%;
   }
 
   .artwork {
-    max-height: 70svh;
+    max-height: min(70svh, calc(100svh / 1.2));
   }
 
   .cover__art {
