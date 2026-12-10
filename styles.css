@@ -93,10 +93,10 @@ a {
 .cover__prompt {
   bottom: max(5vh, env(safe-area-inset-bottom));
   height: auto;
-  max-width: 35vw;
+  max-width: 28vw;
   letter-spacing: .12em;
   position: absolute;
-  width: 170px;
+  width: 136px;
 }
 
 .cover__mark {
