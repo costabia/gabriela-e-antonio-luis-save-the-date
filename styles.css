@@ -38,7 +38,7 @@ a {
 
 .save-the-date::before {
   background-color: var(--paper);
-  background-image: url("assets/2x/fundo-pag2@2x.png");
+  background-image: url("assets/2x/FUNDO-NOVO.png");
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
@@ -52,7 +52,7 @@ a {
 .cover {
   align-items: center;
   background: var(--paper);
-  background-image: url("assets/2x/fundo-pag2@2x.png");
+  background-image: url("assets/2x/FUNDO-NOVO.png");
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
@@ -144,32 +144,32 @@ a {
 }
 
 .artwork__envelope {
-    right: 18%;
-    width: 88%;
-    bottom: 12%;
-    z-index: 1;
-  }
+  left: 18%;
+  width: 80%;
+  bottom: 2%;
+  z-index: 1;
+}
 
 .artwork__card {
-    left: 17%;
-    top: 45%;
-    width: 80%;
+    top: 15%;
+    width: 90%;
     z-index: 4;
 }
 
 .artwork__flower {
-  width: 39%;
-  z-index: 3;
+  width: 69%;
+  z-index: 1;
 }
 
 .artwork__flower--top {
-  right: 10%;
-  top: 25%;
+right: -20%;
+    top: 25%;
+    z-index: 0 !important;
 }
 
 .artwork__flower--bottom {
-  bottom: 1%;
-  left: 1%;
+  top: 40%;
+  left: -15%;
   transform: rotate(-15deg);
 }
 
