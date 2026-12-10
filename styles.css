@@ -66,7 +66,9 @@ a {
   padding: 0;
   position: fixed;
   transition: opacity 650ms ease, transform 850ms cubic-bezier(.2, .75, .25, 1);
-  width: 100%;
+  width: 100vw;
+  min-width: 100vw;
+  margin: 0;
   z-index: 2;
 }
 
@@ -80,7 +82,8 @@ a {
   position: absolute;
   top: 50%;
   transform: translate(-50%, -50%) translateZ(0);
-  width: 100%;
+  width: 100vw;
+  max-width: none;
 }
 
 .cover__prompt {
@@ -122,9 +125,9 @@ a {
   align-items: center;
   display: flex;
   flex-direction: column;
-  gap: clamp(20px, 6.4svh, 42px);
+  gap: clamp(60px, 18.4svh, 92px);
   justify-content: center;
-  max-width: 760px;
+  max-width: 960px;
   width: 100%;
 }
 
@@ -150,6 +153,13 @@ a {
   z-index: 1;
 }
 
+.artwork__church {
+    bottom: 58%;
+    width: 96%;
+    z-index: 2;
+    opacity: 80%;
+}
+
 .artwork__card {
     top: 15%;
     width: 90%;
@@ -163,7 +173,7 @@ a {
 
 .artwork__flower--top {
 right: -20%;
-    top: 25%;
+    top: 15%;
     z-index: 0 !important;
 }
 
@@ -212,6 +222,10 @@ right: -20%;
 
 .invitation.is-revealing .reveal--flower-top {
   animation-delay: 460ms;
+}
+
+.invitation.is-revealing .reveal--church {
+  animation-delay: 580ms;
 }
 
 .invitation.is-revealing .reveal--card {
